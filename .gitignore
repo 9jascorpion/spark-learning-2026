@@ -1,0 +1,22 @@
+#Secrets—NEVERcommit these
+.env
+*.pem
+credentials
+.aws/
+
+#Python
+__pycache__/
+venv/
+.venv/
+*.pyc
+
+#Terraformstate(containssensitive values)
+*.tfstate
+*.tfstate.*
+8
+.terraform/
+
+# Data
+*.csv
+*.parquet
+data/
