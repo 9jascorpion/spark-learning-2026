@@ -19,4 +19,5 @@ venv/
 # Data
 *.csv
 *.parquet
+*.duckdb
 data/
